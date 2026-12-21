@@ -1,0 +1,10 @@
+# Browser caching. Photos: 30 days. CSS/JS/fonts: 1 year, so bump the ?v= number
+# in every page's <link>/<script> tag whenever site.css or site.js changes.
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/favicon.ico
+  Cache-Control: public, max-age=604800

@@ -130,3 +130,6 @@ h3{font-family:"Oswald",sans-serif;font-weight:400;font-size:calc(1rem + 1.2 * v
 
 .menu-open .site-header{position:fixed}
 .menu-open body{overflow:hidden}
+
+/* Touch screens have no hover, so show each show's title under its photo */
+@media (hover:none){.grid-item{aspect-ratio:auto;overflow:visible}.grid-item img{display:block;aspect-ratio:1/1;height:auto}.grid-item .overlay{display:none}.grid-item .grid-title{position:static;display:block;opacity:1;text-align:left;padding:.5em .8em 1.6em 0;font-size:1.2rem}}
